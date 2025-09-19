@@ -1,0 +1,66 @@
+{
+    "lineas": [
+        {"linea": "A", "estaciones": [
+                {"nombre": "ALBERTI", "Lat": -34.60983358, "Lon": -58.40120753, "x": 376, "y": 384, "xNom": 376, "yNom": 386},
+                {"nombre": "PASCO", "Lat": -34.60964596, "Lon": -58.39842699, "x": 433, "y": 384, "xNom": 433, "yNom": 386},
+                {"nombre": "CONGRESO", "Lat": -34.60922568, "Lon": -58.39266882, "x": 493, "y": 384, "xNom": 493, "yNom": 386},
+                {"nombre": "SAENZ PEÑA", "Lat": -34.60941259, "Lon": -58.38677719, "x": 550, "y": 384, "xNom": 550, "yNom": 386},
+                {"nombre": "LIMA", "Lat": -34.60909981, "Lon": -58.3822324, "x": 604, "y": 384, "xNom": 604, "yNom": 386},
+                {"nombre": "PIEDRAS", "Lat": -34.60888172, "Lon": -58.37908515, "x": 693, "y": 384, "xNom": 693, "yNom": 386},
+                {"nombre": "PERU", "Lat": -34.60855907, "Lon": -58.37426773, "x": 734, "y": 384, "xNom": 734, "yNom": 386},
+                {"nombre": "PLAZA DE MAYO", "Lat": -34.60881031, "Lon": -58.3709685, "x": 796, "y": 384, "xNom": 855, "yNom": 365}
+            ]
+        },
+        {"linea": "B","estaciones": [
+                {"nombre": "PASTEUR", "Lat": -34.6046430, "Lon": -58.3994743, "x": 407, "y": 248, "xNom": 407, "yNom": 250},
+                {"nombre": "CALLAO (B)", "Lat": -34.6044195, "Lon": -58.3923142, "x": 490, "y": 248, "xNom": 490, "yNom": 250},
+                {"nombre": "URUGUAY", "Lat": -34.6040936, "Lon": -58.3872961, "x": 550, "y": 248, "xNom": 555, "yNom": 250},
+                {"nombre": "C. PELLEGRINI", "Lat": -34.6036371, "Lon": -58.3807148, "x": 655, "y": 248, "xNom": 655, "yNom": 250},
+                {"nombre": "FLORIDA", "Lat": -34.6032973, "Lon": -58.3750715, "x": 742, "y": 248, "xNom": 742, "yNom": 250},
+                {"nombre": "LEANDRO N. ALEM", "Lat": -34.6029895, "Lon": -58.3699299, "x": 805, "y": 248, "xNom": 805, "yNom": 250}
+            ]
+        },{"linea":"C","estaciones": [
+                {"nombre": "RETIRO", "Lat": -34.59119381, "Lon": -58.37401822, "x": 810, "y": 60, "xNom": 840, "yNom": 40},
+                {"nombre": "SAN MARTIN", "Lat": -34.5950574, "Lon": -58.37781905, "x": 752, "y": 107, "xNom": 790, "yNom": 85},
+                {"nombre": "LAVALLE", "Lat": -34.60176992, "Lon": -58.37815578, "x": 705, "y": 212, "xNom": 740, "yNom": 190},
+                {"nombre": "DIAGONAL NORTE", "Lat": -34.60484374, "Lon": -58.37952998, "x": 686, "y": 296, "xNom": 686, "yNom": 300},
+                {"nombre": "AV. DE MAYO", "Lat": -34.60898331, "Lon": -58.38061072, "x": 640, "y": 384, "xNom": 640, "yNom": 386},
+                {"nombre": "MORENO", "Lat": -34.61261728, "Lon": -58.38044447, "x": 640, "y": 455, "xNom": 640, "yNom": 460},
+                {"nombre": "INDEPENDENCIA (C)", "Lat": -34.6181256, "Lon": -58.38017361, "x": 640, "y": 591, "xNom": 700, "yNom": 575},
+                {"nombre": "SAN JUAN", "Lat": -34.62191673, "Lon": -58.37992118, "x": 640, "y": 695, "xNom": 680, "yNom": 675},
+                {"nombre": "CONSTITUCION", "Lat": -34.62761945, "Lon": -58.38143443, "x": 640, "y": 837, "xNom": 690, "yNom": 815}
+            ]
+        },{"linea": "D","estaciones": [
+                {"nombre": "FACULTAD DE MEDICINA", "Lat": -34.59975708, "Lon": -58.39792376, "x": 397, "y": 148, "xNom": 380, "yNom": 150},
+                {"nombre": "CALLAO (D)", "Lat": -34.59963955, "Lon": -58.39312518, "x": 490, "y": 148, "xNom": 490, "yNom": 150},
+                {"nombre": "TRIBUNALES", "Lat": -34.60158717, "Lon": -58.38514236, "x": 570, "y": 200, "xNom": 615, "yNom": 180},
+                {"nombre": "9 DE JULIO", "Lat": -34.6042452, "Lon": -58.38057434, "x": 655, "y": 270, "xNom": 655, "yNom": 275},
+                {"nombre": "CATEDRAL", "Lat": -34.60780234, "Lon": -58.37395581, "x": 747, "y": 346, "xNom": 747, "yNom": 350}
+            ]
+        },{"linea": "E","estaciones": [
+                {"nombre": "PICHINCHA", "Lat": -34.62310987, "Lon": -58.39706807, "x": 405, "y": 697, "xNom": 405, "yNom": 700},
+                {"nombre": "ENTRE RIOS", "Lat": -34.62271967, "Lon": -58.3915117, "x": 490, "y": 697, "xNom": 490, "yNom": 700},
+                {"nombre": "SAN JOSE", "Lat": -34.62233949, "Lon": -58.38514855, "x": 570, "y": 697, "xNom": 570, "yNom": 700},
+                {"nombre": "INDEPENDENCIA (E)", "Lat": -34.62761945, "Lon": -58.38143443, "x": 585, "y": 590, "xNom": 530, "yNom": 575},
+                {"nombre": "BELGRANO", "Lat": -34.61284911, "Lon": -58.37758089, "x": 668, "y": 486, "xNom": 705, "yNom": 470},
+                {"nombre": "BOLIVAR", "Lat": -34.60924243, "Lon": -58.37368422, "x": 745, "y": 422, "xNom": 780, "yNom": 400}
+            ]
+        }
+    ],
+    "transbordos": [
+        {"origen":"INDEPENDENCIA (C)","linea_origen":"C","destino":"INDEPENDENCIA (E)","linea_destino":"E"},
+        {"origen":"INDEPENDENCIA (E)","linea_origen":"E","destino":"INDEPENDENCIA (C)","linea_destino":"C"},
+        {"origen":"BOLIVAR","linea_origen":"E","destino":"CATEDRAL","linea_destino":"D"},
+        {"origen":"CATEDRAL","linea_origen":"D","destino":"BOLIVAR","linea_destino":"E"},
+        {"origen":"BOLIVAR","linea_origen":"E","destino":"PERU","linea_destino":"A"},
+        {"origen":"PERU","linea_origen":"A","destino":"BOLIVAR","linea_destino":"E"},
+        {"origen":"PERU","linea_origen":"A","destino":"CATEDRAL","linea_destino":"D"},
+        {"origen":"CATEDRAL","linea_origen":"D","destino":"PERU","linea_destino":"A"},
+        {"origen":"LIMA","linea_origen":"A","destino":"AV. DE MAYO","linea_destino":"C"},
+        {"origen":"AV. DE MAYO","linea_origen":"C","destino":"LIMA","linea_destino":"A"},
+        {"origen":"DIAGONAL NORTE","linea_origen":"C","destino":"9 DE JULIO","linea_destino":"D"},
+        {"origen":"9 DE JULIO","linea_origen":"D","destino":"DIAGONAL NORTE","linea_destino":"C"},
+        {"origen":"9 DE JULIO","linea_origen":"D","destino":"C. PELLEGRINI","linea_destino":"B"},
+        {"origen":"C. PELLEGRINI","linea_origen":"B","destino":"9 DE JULIO","linea_destino":"D"}
+    ]
+}
